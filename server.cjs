@@ -21,6 +21,10 @@ const port = Number(process.env.PORT) || 4173;
 
 http.createServer((request, response) => {
   const requested = decodeURIComponent(new URL(request.url, "http://localhost").pathname);
+  if (requested === "/mixtape-ideas" || requested === "/mixtape-ideas/") {
+    response.writeHead(301, { Location: "/make-a-mixtape" });
+    return response.end();
+  }
   const relative = requested === "/" ? "index.html" : requested.replace(/^\/+/, "");
   let file = path.resolve(root, relative);
   if (!file.startsWith(root)) return response.writeHead(403).end();

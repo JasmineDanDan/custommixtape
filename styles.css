@@ -152,7 +152,7 @@ h1 { font: 700 clamp(36px, 5vw, 64px)/1.02 "Fraunces", serif; margin: 9px 0 12px
 .step-tab.active { color:var(--ink); border-color:var(--brick); }
 .step-tab:disabled { cursor:not-allowed; opacity:.42; }
 .editor-panel { border: 1px solid var(--line); border-radius: 7px; background:var(--paper); padding: 23px; min-height: 415px; }
-.step-heading { display:flex; justify-content:space-between; align-items:baseline; gap:12px; margin-bottom:20px; }.step-heading h2 { font: 700 25px "Fraunces", serif; margin:0; }.step-heading span { color:var(--muted); font-size:12px; }
+.step-heading { display:flex; justify-content:space-between; align-items:baseline; gap:12px; margin-bottom:20px; }.step-heading h2,.step-heading h3 { font: 700 25px "Fraunces", serif; margin:0; }.step-heading span { color:var(--muted); font-size:12px; }
 .theme-grid { display:grid; grid-template-columns:repeat(2, 1fr); gap:10px; }
 .backdrop-grid { display:grid; grid-template-columns:repeat(2, 1fr); gap:12px; }
 .backdrop-option { aspect-ratio:1.65; padding:5px; border:1px solid var(--line); border-radius:5px; background:var(--paper); }
@@ -330,7 +330,7 @@ h1 { font: 700 clamp(36px, 5vw, 64px)/1.02 "Fraunces", serif; margin: 9px 0 12px
   .step-tabs { gap:0; margin-bottom:14px; }
   .step-tab { min-width:72px; padding:10px 6px; font-size:12px; }
   .step-heading { align-items:flex-start; margin-bottom:16px; }
-  .step-heading h2 { font-size:22px; }
+  .step-heading h2,.step-heading h3 { font-size:22px; }
   .backdrop-grid { gap:8px; }
   .sticker-grid { gap:7px; }
   .sticker-option { min-height:76px; }
@@ -410,6 +410,9 @@ h1 { font: 700 clamp(36px, 5vw, 64px)/1.02 "Fraunces", serif; margin: 9px 0 12px
 .legal-page a { color:var(--ink); text-decoration:underline; text-underline-offset:3px; }
 .guide-page { width:min(860px,calc(100% - 32px)); margin:0 auto; padding:72px 0 90px; }.guide-page h1 { max-width:780px; margin:10px 0 18px; font:700 clamp(36px,6vw,64px)/.98 "Fraunces",serif; letter-spacing:0; }.guide-page > section { padding:24px 0; border-top:1px solid var(--line); }.guide-page > section:first-of-type { margin-top:46px; }.guide-page h2 { margin:0 0 9px; font:700 24px/1.15 "Fraunces",serif; }.guide-page p { max-width:760px; color:var(--muted); line-height:1.7; }.guide-page .legal-lead { margin-bottom:28px; }.guide-page a { color:var(--ink); text-decoration:underline; text-underline-offset:3px; }.guide-page .guide-cta { display:inline-flex; align-items:center; justify-content:center; color:#fffdf8; text-decoration:none; }
 .guide-page ol,.guide-page ul { max-width:760px; margin:12px 0 0; padding-left:22px; color:var(--muted); line-height:1.7; }.guide-page li + li { margin-top:7px; }.guide-page strong { color:var(--ink); }
+.maker-examples { max-width:1192px; margin:0 auto; padding:48px clamp(18px,4vw,34px); border-top:1px solid var(--line); border-bottom:1px solid var(--line); background:linear-gradient(180deg,rgba(255,253,248,.3),rgba(235,228,214,.48)); }.maker-examples .tool-section-heading { max-width:820px; }.maker-examples .tool-section-heading h2 { margin-bottom:10px; }.maker-examples .tool-section-heading p { max-width:690px; }.maker-example-group + .maker-example-group { margin-top:38px; padding-top:30px; border-top:1px solid var(--line); }.maker-example-group-title { display:flex; align-items:center; gap:12px; margin:0; color:var(--brick); font:500 11px/1.2 "DM Mono",monospace; letter-spacing:.08em; text-transform:uppercase; }.maker-example-group-title::after { content:""; flex:1; height:1px; background:linear-gradient(90deg,var(--line),transparent); }.maker-example-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); align-items:start; gap:22px; margin-top:14px; }.maker-example-card { min-width:0; overflow:hidden; border:1px solid rgba(45,45,43,.13); border-radius:7px; background:var(--paper); box-shadow:0 12px 30px rgba(45,58,60,.07); }.maker-example-media { display:block; height:auto; padding:0; overflow:hidden; background:transparent; }.maker-example-media img { display:block; width:100%; height:auto; max-width:none; max-height:none; object-fit:initial; border-radius:0; box-shadow:none; }.maker-example-copy { padding:18px 20px 20px; }.maker-example-copy h3 { margin:0 0 7px; color:var(--ink); font:700 18px/1.2 "Fraunces",serif; }.maker-example-copy p { margin:0; color:var(--muted); font-size:13px; line-height:1.58; }.maker-desktop-grid .maker-example-card { display:flex; flex-direction:column; }.maker-desktop-grid .maker-example-copy { flex:1; }.maker-mobile-grid .maker-example-card { display:grid; grid-template-columns:230px minmax(0,1fr); }.maker-mobile-grid .maker-example-media { padding:0; background:transparent; }.maker-mobile-grid .maker-example-copy { display:flex; flex-direction:column; justify-content:flex-start; padding:22px 24px; border-left:1px solid var(--line); background:rgba(255,253,248,.78); }
+.maker-page .tool-step-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; }.maker-page .tool-step-grid li { padding:18px; border:1px solid var(--line); border-radius:5px; background:rgba(255,253,248,.55); }.maker-page .tool-step-grid li:first-child { padding-left:18px; border-left:1px solid var(--line); }.maker-page .tool-step-grid strong { font-size:19px; }.maker-page .tool-step-grid span { margin-top:8px; font-size:14px; line-height:1.6; }
+.maker-copy-section { max-width:1192px; margin:0 auto; padding:44px clamp(18px,4vw,34px); border-top:1px solid var(--line); border-bottom:1px solid var(--line); }.maker-copy-section .tool-section-heading { max-width:820px; }.maker-section-body { max-width:820px; margin-top:22px; color:var(--muted); line-height:1.7; }.maker-section-body p { margin:0 0 12px; }.maker-section-body p:last-child { margin-bottom:0; }.maker-table-wrap { margin-top:24px; overflow-x:auto; border:1px solid var(--line); border-radius:5px; background:rgba(255,253,248,.72); }.maker-data-table { width:100%; min-width:620px; border-collapse:collapse; font-size:14px; }.maker-data-table th,.maker-data-table td { padding:12px 14px; text-align:left; vertical-align:top; border-bottom:1px solid var(--line); }.maker-data-table th { color:var(--muted); background:rgba(248,245,237,.72); font:500 11px "DM Mono",monospace; letter-spacing:.04em; text-transform:uppercase; }.maker-data-table td { color:var(--muted); line-height:1.55; }.maker-data-table td:first-child { color:var(--ink); font-weight:600; }.maker-data-table tbody tr:last-child td { border-bottom:0; }.maker-page .tool-links nav { grid-template-columns:repeat(3,minmax(0,1fr)); }.jcard-size-figure { margin:24px 0 18px; padding:16px; border:1px solid var(--line); border-radius:5px; background:rgba(255,253,248,.7); }.jcard-size-diagram { display:block; width:100%; height:auto; }.jcard-size-figure figcaption { margin-top:8px; color:var(--muted); font-size:12px; line-height:1.55; }
 .maker-page { padding-bottom:70px; }.maker-intro { max-width:1260px; align-items:end; }.maker-intro h1 { max-width:900px; margin-top:0; }.maker-intro p { max-width:760px; }.maker-hero-action { margin-top:20px; }.maker-workspace { padding-bottom:42px; }
 .tool-steps,.tool-features,.tool-scenes,.tool-faq,.tool-links { max-width:1192px; margin:0 auto; padding:44px clamp(18px,4vw,34px); border-top:1px solid var(--line); border-bottom:1px solid var(--line); }.tool-section-heading { max-width:820px; }.tool-section-heading h2 { margin:6px 0 8px; font:700 32px/1.12 "Fraunces",serif; }.tool-section-heading p { color:var(--muted); line-height:1.6; }.tool-step-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:0; margin:28px 0 0; padding:0; list-style:none; }.tool-step-grid li { min-width:0; padding:0 18px; border-left:1px solid var(--line); }.tool-step-grid li:first-child { padding-left:0; border-left:0; }.tool-step-grid strong { display:block; margin-bottom:7px; font:700 17px/1.2 "Fraunces",serif; }.tool-step-grid span { display:block; color:var(--muted); font-size:13px; line-height:1.5; }.tool-features { display:grid; grid-template-columns:.72fr 1.28fr; gap:60px; }.tool-feature-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:20px 28px; }.tool-feature-grid article { min-width:0; }.tool-feature-grid h3 { margin:0 0 6px; font:700 18px/1.15 "Fraunces",serif; }.tool-feature-grid p { margin:0; color:var(--muted); font-size:14px; line-height:1.6; }.tool-scenes { display:grid; grid-template-columns:.72fr 1.28fr; gap:60px; }.tool-scene-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; }.tool-scene-grid article { padding:16px; border:1px solid var(--line); border-radius:5px; background:rgba(255,253,248,.55); }.tool-scene-grid h3 { margin:0 0 6px; font:700 18px/1.15 "Fraunces",serif; }.tool-scene-grid p { margin:0; color:var(--muted); font-size:13px; line-height:1.5; }.tool-faq { display:grid; grid-template-columns:.72fr 1.28fr; gap:60px; }.tool-faq .faq { align-self:start; }.tool-links { display:grid; grid-template-columns:.72fr 1.28fr; gap:60px; }.tool-links nav { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:0 24px; }.tool-links nav a { padding:13px 0; color:var(--ink); border-bottom:1px solid var(--line); font:700 15px "Fraunces",serif; text-decoration:none; }.tool-links nav a:hover { color:var(--brick); }
  .custom-gift-page { width:min(1080px,calc(100% - 32px)); }.custom-gift-page > section { padding:34px 0; }.custom-gift-page > section:first-of-type { margin-top:36px; }.gift-case-study { display:grid; grid-template-columns:minmax(0,1.15fr) minmax(260px,.85fr); gap:46px; align-items:center; }.gift-case-study h2 { margin-top:7px; }.gift-case-study p { line-height:1.8; }.case-study-art { padding:18px; border:1px solid var(--line); border-radius:6px; background:#b6d9e2; box-shadow:var(--shadow); }.case-study-art img { display:block; width:100%; height:auto; border-radius:3px; }.case-study-tracks { margin:0 0 16px; padding-left:20px; color:var(--muted); line-height:1.6; }.feature-list { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:8px; margin:18px 0 14px; }.feature-list span { padding:12px; color:var(--ink); border:1px solid var(--line); border-radius:4px; background:#fffdf8; font:600 13px "DM Sans",sans-serif; }.custom-gift-page .faq { max-width:760px; }.custom-gift-page ol { max-width:760px; }
@@ -418,10 +421,178 @@ h1 { font: 700 clamp(36px, 5vw, 64px)/1.02 "Fraunces", serif; margin: 9px 0 12px
 .credits-list article { padding:18px 20px; border:1px solid var(--line); border-radius:4px; background:rgba(255,253,248,.52); }
 .credits-list h2 { margin-bottom:6px; font-size:18px; }
 .credits-list p { font-size:13px; }
+@media (max-width: 960px) {
+  .maker-example-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+}
 @media (max-width: 620px) {
   .site-footer { flex-direction:column; gap:18px; }
   .site-footer small { max-width:none; }
   .legal-page { padding-top:46px; }
   .guide-page { padding-top:46px; }
   .legal-lead { margin-bottom:34px; font-size:16px; }
+  .maker-examples { padding:34px 18px; }
+  .maker-example-grid { grid-template-columns:1fr; }
+  .maker-example-media { height:auto; padding:0; }
+  .maker-mobile-grid .maker-example-card { grid-template-columns:1fr; }
+  .maker-mobile-grid .maker-example-copy { padding:18px 20px 20px; border-top:1px solid var(--line); border-left:0; }
+  .maker-mobile-card { grid-template-columns:1fr; }
+  .maker-mobile-card .maker-example-media { padding:14px; }
+  .maker-mobile-card .maker-example-copy { padding:18px 20px 20px; }
+  .maker-page .tool-step-grid { grid-template-columns:1fr; }
+  .maker-page .tool-step-grid li { padding:16px 0 0; border:0; border-top:1px solid var(--line); border-radius:0; background:transparent; }
+  .maker-page .tool-step-grid li:first-child { padding-left:0; border-top:0; }
+  .maker-page .tool-links nav { grid-template-columns:1fr; }
+}
+
+/* Final responsive overrides for component rules declared later in this file. */
+@media (max-width: 820px) {
+  .tool-features,
+  .tool-scenes,
+  .tool-faq,
+  .tool-links {
+    grid-template-columns:1fr;
+    gap:24px;
+  }
+  .tool-feature-grid {
+    grid-template-columns:1fr;
+    gap:18px;
+  }
+  .tool-scene-grid {
+    grid-template-columns:repeat(2,minmax(0,1fr));
+  }
+  .tool-links nav {
+    grid-template-columns:1fr;
+  }
+  .gift-case-study {
+    grid-template-columns:1fr;
+    gap:24px;
+  }
+  .feature-list {
+    grid-template-columns:repeat(2,minmax(0,1fr));
+  }
+  .idea-grid {
+    grid-template-columns:1fr;
+  }
+  .maker-table-wrap {
+    max-width:100%;
+    -webkit-overflow-scrolling:touch;
+    overscroll-behavior-x:contain;
+  }
+}
+
+@media (max-width: 620px) {
+  .site-header {
+    height:auto;
+    min-height:74px;
+    display:grid;
+    grid-template-columns:1fr;
+    align-content:center;
+    gap:7px;
+    padding:10px 14px 9px;
+  }
+  .brand {
+    width:max-content;
+    gap:7px;
+    font-size:19px;
+    white-space:nowrap;
+  }
+  .site-nav {
+    width:100%;
+    justify-content:space-between;
+    gap:8px;
+  }
+  .site-nav a {
+    font-size:10px;
+    letter-spacing:0;
+    white-space:nowrap;
+  }
+  .tool-features,
+  .tool-scenes,
+  .tool-faq,
+  .tool-links {
+    gap:22px;
+    padding-top:34px;
+    padding-bottom:34px;
+  }
+  .maker-page .tool-links nav {
+    grid-template-columns:1fr;
+  }
+  .gift-case-study {
+    gap:20px;
+  }
+  .maker-data-table {
+    min-width:0;
+    table-layout:fixed;
+    font-size:12px;
+  }
+  .maker-data-table th,
+  .maker-data-table td {
+    padding:10px 8px;
+    overflow-wrap:anywhere;
+  }
+  .maker-data-table th {
+    font-size:9px;
+    letter-spacing:0;
+  }
+  .guide-page table {
+    width:100%;
+    table-layout:fixed;
+    border-collapse:collapse;
+    font-size:11.5px;
+    line-height:1.45;
+  }
+  .guide-page th,
+  .guide-page td {
+    padding:8px 5px;
+    border-top:1px solid var(--line);
+    text-align:left;
+    vertical-align:top;
+    overflow-wrap:anywhere;
+  }
+  .share-panel div {
+    grid-template-columns:1fr;
+  }
+  .gift-heading h1,
+  .tool-section-heading h2,
+  .maker-copy-section h2 {
+    overflow-wrap:anywhere;
+  }
+}
+
+@media (max-width: 420px) {
+  .site-header {
+    min-height:70px;
+    gap:6px;
+    padding:8px 12px;
+  }
+  .brand {
+    font-size:17px;
+  }
+  .brand-mark {
+    width:20px;
+    height:15px;
+  }
+  .site-nav {
+    gap:6px;
+  }
+  .site-nav a {
+    font-size:9.5px;
+  }
+  .gift-heading h1 {
+    font-size:31px;
+  }
+  .maker-data-table {
+    font-size:11.5px;
+  }
+  .maker-data-table th,
+  .maker-data-table td {
+    padding:9px 6px;
+  }
+  .guide-page table {
+    font-size:10.5px;
+  }
+  .guide-page th,
+  .guide-page td {
+    padding:7px 4px;
+  }
 }
